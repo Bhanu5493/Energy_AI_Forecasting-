@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="index-header" style="text-align: center; margin-top: 40px;">
+  <h2 style="font-size: 2.2rem; color: #f1f5f9;">🔋 Smart Renewable Energy Forecasting</h2>
+  <p style="max-width: 700px; margin: 10px auto; color: #cbd5e1; font-size: 1.1rem;">
+    Explore how meteorological data and Generative AI come together to revolutionize energy output predictions for a sustainable future.
+  </p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin: 40px 0; padding: 0 1rem;">
+  <!-- Card 1 -->
+  <div class="card" style="flex: 1 1 300px; background: rgba(255,255,255,0.05); border-radius: 12px; padding: 1.5rem; backdrop-filter: blur(10px); box-shadow: 0 4px 10px rgba(0,0,0,0.3);">
+    <h3 style="color: #fbbf24;">🌦 Meteorological Input</h3>
+    <p style="color: #e2e8f0;">Enter values like temperature, wind speed, humidity, solar irradiance, and rainfall to start forecasting.</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="card" style="flex: 1 1 300px; background: rgba(255,255,255,0.05); border-radius: 12px; padding: 1.5rem; backdrop-filter: blur(10px); box-shadow: 0 4px 10px rgba(0,0,0,0.3);">
+    <h3 style="color: #22d3ee;">🧠 Powered by Generative AI</h3>
+    <p style="color: #e2e8f0;">Gemini AI interprets the data and generates an intelligent energy forecast with explanation.</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="card" style="flex: 1 1 300px; background: rgba(255,255,255,0.05); border-radius: 12px; padding: 1.5rem; backdrop-filter: blur(10px); box-shadow: 0 4px 10px rgba(0,0,0,0.3);">
+    <h3 style="color: #4ade80;">📊 Instant Results</h3>
+    <p style="color: #e2e8f0;">See predicted energy output per hour, day, and month—instantly visualized on the same page.</p>
+  </div>
+</div>
+
+{% endblock %}
